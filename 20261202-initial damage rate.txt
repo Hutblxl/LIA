@@ -1,0 +1,7 @@
+# Initial damage probability a_{si0} of candidate warehouses
+# 5 warehouses x 5 scenarios (Warehouse 1 to 5, Scenario 1 to 5)
+0.02 0.01 0.04 0.05 0.02
+0.06 0.08 0.10 0.10 0.08
+0.12 0.13 0.14 0.15 0.15
+0.20 0.16 0.24 0.18 0.20
+0.32 0.30 0.34 0.30 0.35

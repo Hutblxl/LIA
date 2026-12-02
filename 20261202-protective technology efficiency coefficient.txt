@@ -1,0 +1,7 @@
+# Protection technology effectiveness coefficient kappa_{si} of candidate warehouses
+# 5 warehouses x 5 scenarios (Warehouse 1 to 5, Scenario 1 to 5)
+0.00020 0.00018 0.00016 0.00015 0.00012
+0.00016 0.00015 0.00014 0.00012 0.00010
+0.00012 0.00014 0.00010 0.00009 0.00009
+0.00010 0.00012 0.0009 0.00008 0.00009
+0.00008 0.00009 0.00007 0.00006 0.00008
